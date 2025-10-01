@@ -19,12 +19,12 @@ public class JavatestApplication {
         SecondSolution secondSolution = context.getBean(SecondSolution.class);
         ThirdSolution thirdSolution = context.getBean(ThirdSolution.class);
 
-        String[] words = {"i", "love", "leetcode", "i", "love", "coding"};
+        String[] words = {"satu", "dua", "tiga", "dua", "satu", "satu"};
         int k = 2;
 
         System.out.println(firstSolution.firstQuest(words, k));
         secondSolution.QuestionNumber2();
         thirdSolution.QuestionNumber3();
 	}
-    
+
 }
