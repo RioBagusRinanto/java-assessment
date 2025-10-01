@@ -22,7 +22,7 @@ public class SecondSolution {
         System.out.println("second question finish ------------");
     }
 
-    public static boolean secondQuest(Object input) {
+    static boolean secondQuest(Object input) {
 
         if (input == null) return true;
 

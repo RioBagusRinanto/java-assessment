@@ -8,7 +8,7 @@ import java.util.Map;
 @Service
 public class FourthSolution {
 
-    public static void countWords(String text) {
+    static void countWords(String text) {
 
         text = text.toLowerCase().replaceAll("[^a-z\\s]", "");
 

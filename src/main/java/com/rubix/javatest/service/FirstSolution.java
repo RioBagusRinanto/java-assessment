@@ -7,7 +7,7 @@ import java.util.*;
 
 @Service
 public class FirstSolution {
-    public List<String> firstQuest(String[] words, int k) {
+    List<String> firstQuest(String[] words, int k) {
         Map<String, Integer> freqMap = new HashMap<>();
         for (String w : words) {
             freqMap.put(w, freqMap.getOrDefault(w, 0) + 1);
@@ -28,6 +28,15 @@ public class FirstSolution {
             result.add(heap.poll());
         }
         return result;
+    }
+
+    public void QuestionNumber1(){
+        System.out.println("question number 1 start --------");
+        String[] words = {"satu", "dua", "tiga", "dua", "satu", "satu"};
+        int k = 2;
+
+        System.out.println(firstQuest(words, k));
+        System.out.println("question number 1 finish -------");
     }
 
 }

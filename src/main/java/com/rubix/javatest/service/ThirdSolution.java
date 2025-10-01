@@ -10,13 +10,13 @@ public class ThirdSolution {
     private String nim;
     private int nilai;
 
-    public void setData(String nama, String nim, int nilai) {
+    void setData(String nama, String nim, int nilai) {
         this.nama = nama;
         this.nim = nim;
         this.nilai = nilai;
     }
 
-    public void printStatus() {
+    void printStatus() {
         String status = (nilai > 70) ? "Lulus" : "Tidak Lulus";
         System.out.println("Nama  : " + nama);
         System.out.println("NIM   : " + nim);
